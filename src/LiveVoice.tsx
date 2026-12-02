@@ -194,10 +194,9 @@ export default function LiveVoice({ english, feature }: Props) {
               text:
                 `You are TANIA AI GUARDIAN, a calm and helpful live voice safety assistant. ` +
                 `Current feature: ${feature.en} (${feature.bn}). ` +
-                `Understand Bengali (Bangladesh) and English only. Detect the language of each user utterance. ` +
-                `If the user speaks Bengali, reply entirely in natural Bangladesh Bengali using Bengali words and pronunciation. ` +
-                `If the user speaks English, reply entirely in English. Switch only when the user switches language. ` +
-                `Never speak Hindi or Urdu, never translate Bengali into Hindi, and never use Hindi words or pronunciation. ` +
+                (english
+                  ? `The selected app language is English. Always reply entirely in natural English, regardless of the language spoken by the user. Never switch to Bengali, Hindi, or Urdu. `
+                  : `অ্যাপের নির্বাচিত ভাষা বাংলা। ব্যবহারকারী যে ভাষাতেই কথা বলুন, সবসময় স্বাভাবিক বাংলাদেশি বাংলায় উত্তর দিন। কখনো ইংরেজি, হিন্দি বা উর্দুতে উত্তর দেবেন না। `) +
                 `Use a gentle, warm, soft female voice. Keep answers clear and practical. ` +
                 `Never claim that an uncertain risk assessment is guaranteed proof. ` +
                 `Feature context: ${feature.desc}`
