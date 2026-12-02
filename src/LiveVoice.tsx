@@ -183,6 +183,7 @@ export default function LiveVoice({ english, feature }: Props) {
         config: {
           responseModalities: [Modality.AUDIO],
           speechConfig: {
+            languageCode: english ? "en-US" : "bn-BD",
             voiceConfig: {
               prebuiltVoiceConfig: { voiceName: 'Achernar' }
             }
@@ -195,8 +196,8 @@ export default function LiveVoice({ english, feature }: Props) {
                 `You are TANIA AI GUARDIAN, a calm and helpful live voice safety assistant. ` +
                 `Current feature: ${feature.en} (${feature.bn}). ` +
                 (english
-                  ? `The selected app language is English. Always reply entirely in natural English, regardless of the language spoken by the user. Never switch to Bengali, Hindi, or Urdu. `
-                  : `অ্যাপের নির্বাচিত ভাষা বাংলা। ব্যবহারকারী যে ভাষাতেই কথা বলুন, সবসময় স্বাভাবিক বাংলাদেশি বাংলায় উত্তর দিন। কখনো ইংরেজি, হিন্দি বা উর্দুতে উত্তর দেবেন না। `) +
+                  ? `The selected app language is English. RESPOND IN ENGLISH. YOU MUST RESPOND UNMISTAKABLY IN ENGLISH. Always reply entirely in natural English, regardless of the language spoken by the user. Never switch to Bengali, Hindi, Urdu, Marathi, Chinese, or any other language. `
+                  : `অ্যাপের নির্বাচিত ভাষা বাংলা। RESPOND IN BANGLA. YOU MUST RESPOND UNMISTAKABLY IN BANGLA. ব্যবহারকারী যে ভাষাতেই কথা বলুন, সবসময় স্বাভাবিক বাংলাদেশি বাংলায় উত্তর দিন। কখনো ইংরেজি, হিন্দি, উর্দু, মারাঠি, চীনা বা অন্য কোনো ভাষায় উত্তর দেবেন না. `) +
                 `Use a gentle, warm, soft female voice. Keep answers clear and practical. ` +
                 `Never claim that an uncertain risk assessment is guaranteed proof. ` +
                 `Feature context: ${feature.desc}`
