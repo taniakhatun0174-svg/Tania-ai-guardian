@@ -188,7 +188,7 @@ export default function LiveVoice({ english, feature }: Props) {
               prebuiltVoiceConfig: { voiceName: 'Achernar' }
             }
           },
-          inputAudioTranscription: {},
+          inputAudioTranscription: { languageCodes: [english ? "en-US" : "bn-BD"] },
           outputAudioTranscription: {},
           systemInstruction: {
             parts: [{
